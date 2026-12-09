@@ -1,0 +1,26 @@
+[
+  {
+    "id": "S001",
+    "firstName": "Студент",
+    "lastName": "1",
+    "birthDate": "2005-01-01T00:00:00.000",
+    "enrolledCourses": [],
+    "grades": {}
+  },
+  {
+    "id": "S002",
+    "firstName": "Студент",
+    "lastName": "2",
+    "birthDate": "2005-01-01T00:00:00.000",
+    "enrolledCourses": [],
+    "grades": {}
+  },
+  {
+    "id": "S003",
+    "firstName": "Студент",
+    "lastName": "3",
+    "birthDate": "2005-01-01T00:00:00.000",
+    "enrolledCourses": [],
+    "grades": {}
+  }
+]
